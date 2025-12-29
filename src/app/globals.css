@@ -5,55 +5,55 @@ All colors MUST be HSL.
 */
 
 :root {
-  /* Pure white background with crisp black text */
+  /* Pure white background with crisp text */
   --background: 0 0% 100%;
-  --foreground: 0 0% 0%;
+  --foreground: 220 15% 20%;
 
-  /* Clean white cards with black text */
+  /* Clean white cards with dark text */
   --card: 0 0% 100%;
-  --card-foreground: 0 0% 0%;
+  --card-foreground: 220 15% 20%;
 
   /* Popovers with white background */
   --popover: 0 0% 100%;
-  --popover-foreground: 0 0% 0%;
+  --popover-foreground: 220 15% 20%;
 
-  /* Primary: Black with white text */
-  --primary: 0 0% 0%;
+  /* Primary: Modern Blue */
+  --primary: 217 91% 60%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary: Light gray background with black text */
-  --secondary: 0 0% 97%;
-  --secondary-foreground: 0 0% 0%;
+  /* Secondary: Soft Blue-Gray background */
+  --secondary: 214 32% 95%;
+  --secondary-foreground: 220 15% 20%;
 
-  /* Muted: Subtle gray with darker text */
-  --muted: 0 0% 96%;
-  --muted-foreground: 0 0% 40%;
+  /* Muted: Light Blue-Gray with darker text */
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
 
-  /* Accent: Light gray */
-  --accent: 0 0% 96%;
-  --accent-foreground: 0 0% 0%;
+  /* Accent: Light Blue */
+  --accent: 210 40% 96%;
+  --accent-foreground: 220 15% 20%;
 
   /* Destructive: Clean red */
   --destructive: 0 70% 50%;
   --destructive-foreground: 0 0% 100%;
 
-  /* Borders: Subtle gray */
-  --border: 0 0% 90%;
-  --input: 0 0% 90%;
-  --ring: 0 0% 0%;
+  /* Borders: Soft gray-blue */
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 217 91% 60%;
 
   /* Minimal rounded corners */
-  --radius: 0.375rem;
+  --radius: 0.5rem;
 
-  /* Sidebar: Clean white with black text */
+  /* Sidebar: Clean white with modern blue accents */
   --sidebar-background: 0 0% 100%;
-  --sidebar-foreground: 0 0% 0%;
-  --sidebar-primary: 0 0% 0%;
+  --sidebar-foreground: 220 15% 20%;
+  --sidebar-primary: 217 91% 60%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 0 0% 96%;
-  --sidebar-accent-foreground: 0 0% 0%;
-  --sidebar-border: 0 0% 90%;
-  --sidebar-ring: 0 0% 0%;
+  --sidebar-accent: 210 40% 96%;
+  --sidebar-accent-foreground: 220 15% 20%;
+  --sidebar-border: 214 32% 91%;
+  --sidebar-ring: 217 91% 60%;
 }
 
 .dark {

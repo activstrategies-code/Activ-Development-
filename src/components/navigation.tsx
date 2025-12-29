@@ -20,7 +20,7 @@ export function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 z-50 w-full border-b border-white/10 bg-[#1a1f36]/80 backdrop-blur-md">
+    <nav className="fixed top-0 z-50 w-full border-b border-gray-200 bg-white/90 backdrop-blur-md shadow-sm">
       <div className="container mx-auto flex items-center justify-between px-4 py-4 lg:px-8">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
@@ -31,7 +31,7 @@ export function Navigation() {
             height={40}
             className="h-10 w-10"
           />
-          <span className="text-xl font-bold text-white">Activ Strategies</span>
+          <span className="text-xl font-bold text-gray-900">Activ Strategies</span>
         </Link>
 
         {/* Desktop Navigation */}
@@ -40,7 +40,7 @@ export function Navigation() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-gray-300 transition-colors hover:text-white"
+              className="text-sm font-medium text-gray-700 transition-colors hover:text-blue-600"
             >
               {link.label}
             </Link>
@@ -51,7 +51,7 @@ export function Navigation() {
         <div className="hidden lg:block">
           <Button
             asChild
-            className="bg-[#0066ff] hover:bg-[#0052cc] text-white"
+            className="bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/25"
           >
             <Link href="/consultation">Get Started</Link>
           </Button>
@@ -59,7 +59,7 @@ export function Navigation() {
 
         {/* Mobile Menu Button */}
         <button
-          className="lg:hidden text-white"
+          className="lg:hidden text-gray-900"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label="Toggle menu"
         >
@@ -78,14 +78,14 @@ export function Navigation() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="border-t border-white/10 bg-[#1a1f36] lg:hidden"
+            className="border-t border-gray-200 bg-white lg:hidden"
           >
             <div className="container mx-auto flex flex-col gap-4 px-4 py-6">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-sm font-medium text-gray-300 transition-colors hover:text-white"
+                  className="text-sm font-medium text-gray-700 transition-colors hover:text-blue-600"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {link.label}
@@ -93,7 +93,7 @@ export function Navigation() {
               ))}
               <Button
                 asChild
-                className="bg-[#0066ff] hover:bg-[#0052cc] text-white"
+                className="bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/25"
               >
                 <Link href="/consultation">Get Started</Link>
               </Button>
