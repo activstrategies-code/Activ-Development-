@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Boilerplate",
-  description: "Production-ready Next.js boilerplate with TypeScript, Tailwind CSS, and Radix UI",
+  title: "Activ Strategies | Custom Software Development for Small Businesses",
+  description: "Affordable custom software solutions starting at $299/month. We build applications customized to YOUR business workflow, not the other way around. App leasing options available.",
 };
 
 export default function RootLayout({
