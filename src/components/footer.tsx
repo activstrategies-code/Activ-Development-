@@ -6,7 +6,7 @@ export function Footer() {
   return (
     <footer className="border-t border-white/10 bg-[#1a1f36] text-gray-300">
       <div className="container mx-auto px-4 py-12 lg:px-8">
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-5">
           {/* Services */}
           <div>
             <h3 className="mb-4 text-sm font-semibold text-white">Services</h3>
@@ -106,6 +106,18 @@ export function Footer() {
                 >
                   <Twitter className="h-5 w-5" />
                 </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Developer */}
+          <div>
+            <h3 className="mb-4 text-sm font-semibold text-white">Developer</h3>
+            <ul className="space-y-2 text-sm">
+              <li>
+                <Link href="/admin" className="hover:text-white transition-colors">
+                  Admin Portal
+                </Link>
               </li>
             </ul>
           </div>
